@@ -1,0 +1,3 @@
+[submodule "fhevm"]
+	path = fhevm
+	url = https://github.com/zama-ai/fhevm-solidity.git

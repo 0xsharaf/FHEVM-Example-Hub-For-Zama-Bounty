@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "lib": ["es2023"],
+    "module": "CommonJS",          // Change from node16 → CommonJS for Hardhat compatibility
+    "target": "es2022",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,     // Required if you import JSON artifacts
+    "outDir": "dist"
+  },
+  "include": [
+    "scripts",
+    "test",
+    "typechain",
+    "hardhat.config.ts"
+  ]
+}
