@@ -1,17 +1,11 @@
-# FHEVM Example Hub Bounty Submission Metadata
-
-title: "FHEVM Example Hub For Zama Bounty"
-author: "Sharaf "
-github: "https://github.com/0xsharaf/FHEVM-Example-Hub-For-Zama-Bounty.git"
-description: "A simple Fully Homomorphic Encryption (FHE) simulation in Solidity using Hardhat. Demonstrates storing a secret and performing add/multiply operations."
-language: "Solidity"
-framework: "Hardhat"
-contracts:
-  - "contracts/FHEVMExample.sol"
-tests:
-  - "test/FHEVMExample.test.ts"
-tags:
-  - "FHE"
-  - "Solidity"
-  - "Homomorphic Encryption"
-  - "Hardhat"
+project_name: FHEVM Example Hub
+author: 0xsharaf
+github_repo: https://github.com/0xsharaf/FHEVM-Example-Hub-For-Zama-Bounty
+description: >
+  A beginner-friendly FHEVM example project demonstrating encrypted state,
+  arithmetic on ciphertexts, and Hardhat-based testing for Zama FHEVM smart contracts.
+category: example-hub
+language: solidity
+framework: hardhat
+fhevm_version: latest
+license: MIT
