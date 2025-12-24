@@ -1,7 +1,23 @@
-# Sample Hardhat 3 Beta Project (minimal)
+# FHEVM Example Hub Bounty Submission
 
-This project has a minimal setup of Hardhat 3 Beta, without any plugins.
+This project demonstrates a simple Fully Homomorphic Encryption (FHE) simulation in Solidity using Hardhat.
 
-## What's included?
+## Features
 
-The project includes native support for TypeScript, Hardhat scripts, tasks, and support for Solidity compilation and tests.
+- `FHEVMExample.sol` contract:
+  - `storeSecret(uint256)` → store encrypted secret
+  - `addToSecret(uint256)` → simulate homomorphic addition
+  - `multiplySecret(uint256)` → simulate homomorphic multiplication
+  - `getSecret()` → read stored value (for testing)
+
+- TypeScript test using Hardhat + ethers.js:
+  - Deploy the contract
+  - Test storing a secret
+  - Test addition & multiplication operations
+
+## How to Run
+
+```bash
+npm install
+npx hardhat compile
+npx hardhat test
