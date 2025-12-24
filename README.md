@@ -1,21 +1,19 @@
-# FHEVM Example Hub Bounty Submission
+# FHEVM Example Hub (Zama Bounty)
 
-This project demonstrates a simple Fully Homomorphic Encryption (FHE) simulation in Solidity using Hardhat.
+This repository provides a simple and beginner-friendly example of building,
+testing, and running smart contracts using **Zama’s FHEVM**.
 
-## Features
+## What this demonstrates
+- Encrypted state variables using FHE
+- Encrypted arithmetic on-chain
+- Writing and testing FHEVM smart contracts with Hardhat
 
-- `FHEVMExample.sol` contract:
-  - `storeSecret(uint256)` → store encrypted secret
-  - `addToSecret(uint256)` → simulate homomorphic addition
-  - `multiplySecret(uint256)` → simulate homomorphic multiplication
-  - `getSecret()` → read stored value (for testing)
+## Project structure
+- `contracts/` – Solidity FHEVM example contract
+- `test/` – Hardhat tests interacting with encrypted values
+- `submission.yaml` – Bounty submission metadata
 
-- TypeScript test using Hardhat + ethers.js:
-  - Deploy the contract
-  - Test storing a secret
-  - Test addition & multiplication operations
-
-## How to Run
+## How to run
 
 ```bash
 npm install
